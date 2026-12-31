@@ -669,6 +669,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/rajaditya954/Leetcode-Sol/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/rajaditya954/Leetcode-Sol/tree/master/0210-course-schedule-ii) |
+| [1791-find-center-of-star-graph](https://github.com/rajaditya954/Leetcode-Sol/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/rajaditya954/Leetcode-Sol/tree/master/2076-process-restricted-friend-requests) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/rajaditya954/Leetcode-Sol/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Topological Sort
